@@ -1,4 +1,4 @@
-[Обсуждение 8](../incoming/chatgpt/dialogue.md#t8)
+**Обсуждение 8**
 
 # Roots of Liberty — эволюция концепции
 
@@ -355,7 +355,7 @@ Human Agency &amp; System Viability
 
 ---
 
-[Обсуждение 9](../incoming/chatgpt/dialogue.md#t9)
+**Обсуждение 9**
 
 # Roots of Liberty — дерево свободы
 
@@ -523,7 +523,7 @@ Human Agency &amp; System Viability
 
 ---
 
-[Обсуждение 10](../incoming/chatgpt/dialogue.md#t10)
+**Обсуждение 10**
 
 # Roots of Liberty — пять уровней свободы
 
@@ -553,7 +553,7 @@ Human Agency &amp; System Viability
 
 ## Интерактивное дерево свободы
 
-**[Открыть Roots of Liberty — интерактивное дерево](../incoming/chatgpt/roots_of_liberty.html)**
+**[Открыть Roots of Liberty — интерактивное дерево](../tree/roots_of_liberty_v2.html)**
 
 HTML · Работает в браузере, без внешних зависимостей
 

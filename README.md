@@ -15,7 +15,7 @@
 ## С чего начать
 
 1. [Редактируемый PowerPoint v3](presentation/cognitive_harness_part1_roots_of_liberty_v3.pptx) · 45 слайдов первой части «Как использовать ИИ, не теряя себя».
-2. [Интерактивное дерево v2](tree/roots_of_liberty_v2.html) · открыть в браузере. Для показа после слайда 45 открыть отдельно.
+2. [Интерактивное дерево v2](tree/roots_of_liberty_v2.html) · скачайте HTML через Download raw file на GitHub и откройте его в браузере. Дерево работает без интернета. Для показа после слайда 45 открыть отдельно.
 3. [Карта рассказа](narrative/story.md) · переходы, пять осей и шесть формулировок с привязкой к слайдам.
 4. [Эволюция модели](narrative/evolution.md) · выдержки из ответов ChatGPT. Последующие правки Тараса имеют приоритет, в частности крона пока не согласована.
 
@@ -27,9 +27,4 @@
 
 ## Исходники
 
-[Переписка](incoming/chatgpt/dialogue.md) · [обложка выступления](incoming/chatgpt/image.webp) · [презентация v2, 39 слайдов](incoming/chatgpt/cognitive_harness_part1_roots_of_liberty_v2.pptx) · [первое дерево](incoming/chatgpt/roots_of_liberty.html). В этой же папке сохранены исходные v3 и дерево v2. Архив для внутренней работы.
-
-## Связанный доклад
-
-Для Roots of Liberty IT Club подготовлен отдельный доклад Тараса «Когнитивный скафандр. Как вернуть себе авторство и присутствие в своей жизни». [Показ, сценарий и упражнение](../hanuman-sibling/projects/2026-12-08_cognitive-harness/2026-12-12_roots-of-liberty/Открыть%20сначала.md) хранятся в соседнем проекте. В исходниках есть личные материалы.
-
+[Обложка выступления](incoming/chatgpt/image.webp) · [презентация v2, 39 слайдов](incoming/chatgpt/cognitive_harness_part1_roots_of_liberty_v2.pptx) · [первое дерево](incoming/chatgpt/roots_of_liberty.html). В этой же папке сохранены исходные v3 и дерево v2.
